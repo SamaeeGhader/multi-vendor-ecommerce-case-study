@@ -1,0 +1,28 @@
+# Secrets and local environment
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+
+# Dependencies and build output
+/vendor/
+/node_modules/
+/public/build/
+/public/hot
+
+# Runtime data and backups
+/storage/logs/
+/storage/framework/cache/
+*.sql
+*.sql.gz
+*.dump
+*.bak
+
+# Local IDE and OS files
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
